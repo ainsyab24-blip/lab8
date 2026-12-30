@@ -1,12 +1,10 @@
 **Name:** AINSYA BATRISYA BINTI ABDULLAH
 **ID:** 52215125921
 **Flags:** 8 total
-
-
 ## 📁 Repo Structure
 
 ```
-lab8-writeup/
+lab6-writeup/
 ├── README.md
 └── images/        (122 screenshots, numbered to match each step below)
 ```
@@ -737,6 +735,3 @@ cat /root/flag.txt
 - MySQL client
 - catdoc, exiftool, wget
 
----
-
-*Write-up by **Your Name Here** — for educational/CTF practice purposes only.*
